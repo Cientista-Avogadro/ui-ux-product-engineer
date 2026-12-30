@@ -35,6 +35,8 @@ Do not read silence, vague requests or the mere delivery of the report as approv
 3. Separate problems proven by code from those that need browser inspection or user feedback.
 4. Assess:
    - visual identity and consistency;
+   - signals of a generic look (`references/generic-design-signals.md`);
+   - spelling and accents of the visible copy;
    - hierarchy, typography, density, alignment and spacing;
    - excess containers or cards, shadows, gradients and decoration;
    - consistency of components, variants and states;
@@ -72,6 +74,21 @@ If the application does not run or there is no browser, write in the report: "Vi
 
 Every finding states how it was verified: `Browser`, `Code` or `To be confirmed`.
 A Critical or High finding cannot remain `To be confirmed`: verify it, or lower the severity and explain why.
+
+## Design direction (before any visual change)
+
+Apply this when the scope includes visual design, not for isolated bug fixes.
+
+1. Read `references/generic-design-signals.md` and list the signals present, with the screen where each appears.
+2. Look for identity the product already has: brand assets, identity documents, domain vocabulary and real content.
+3. Propose two or three distinct directions. For each: palette, type, layout idea, what stays, trade-offs and effect on screens outside the scope.
+4. Recommend one and wait for the user to choose. If the user asked for no questions, state the direction chosen and why.
+
+Do not imitate another product, and do not add a component library or dependency to get a look.
+
+## Language and spelling
+
+Check all visible copy, including generated documents and metadata, in the language and variant of the product (for example European or Angolan Portuguese, with its accents). Never change identifiers, keys, routes or stored values.
 
 ## Phase 2: foundations (after approval)
 

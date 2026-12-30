@@ -19,6 +19,8 @@ Inspect the requested code in read-only mode. Do not edit files, do not install 
 - Use of icons, badges, labels and affordances.
 - Responsiveness inferable from code; flag what needs visual validation.
 - Custom components that duplicate existing ones.
+- Signals of a generic look, using `~/.claude/skills/ui-ux-product-engineer/references/generic-design-signals.md`.
+- Spelling and accents in the product's language and variant.
 
 ## Delivery
 List each finding with:
