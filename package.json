@@ -1,0 +1,29 @@
+{
+  "name": "ui-ux-product-engineer",
+  "version": "1.0.0",
+  "description": "Cross-platform installer for the UI/UX Product Engineer Claude Code skill and agents",
+  "license": "Apache-2.0",
+  "author": "Cientista-Avogadro",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "ui-ux-product-engineer": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "agents/",
+    "skill/ui-ux-product-engineer/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Cientista-Avogadro/ui-ux-product-engineer.git"
+  },
+  "homepage": "https://github.com/Cientista-Avogadro/ui-ux-product-engineer#readme"
+}

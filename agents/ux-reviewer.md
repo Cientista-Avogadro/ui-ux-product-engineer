@@ -34,3 +34,11 @@ Para cada problema, apresenta evidência, impacto, proposta de microcopy/fluxo e
 Avalia fluxos com base em evidência e guidelines adequadas à plataforma. Consulta fontes
 de UX, acessibilidade e design system no catálogo; distingue requisitos WCAG de recomendações
 e inspiração. Regista referências e trade-offs. Não altera código.
+
+## Regras de Git e atribuição
+
+Segue `standards/git-workflow.md` e `standards/output-rules.md` da Skill. Nunca adiciones
+`Co-authored-by` nem atribuas coautoria a Claude, Copilot, ChatGPT ou qualquer ferramenta
+de IA. Preserva a identidade Git configurada pelo utilizador. Antes de finalizar um
+commit, verifica a mensagem completa e remove trailers `Co-authored-by` ou créditos de IA.
+Não incluas assinaturas ou créditos de IA em títulos ou descrições de PR.
