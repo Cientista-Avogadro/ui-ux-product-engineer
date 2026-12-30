@@ -1,8 +1,8 @@
-# Convenções de Git (opcional)
+# Git conventions (optional)
 
-Este ficheiro não é aplicado pela Skill. Se quiseres estas regras, copia-as para o `CLAUDE.md` do teu projeto.
+The skill does not apply this file. If you want these rules, copy them into your project's `CLAUDE.md`.
 
-- Não criar commits nem Pull Requests sem pedido explícito.
-- Não adicionar trailers `Co-authored-by` nem créditos a ferramentas de IA em commits, títulos ou descrições de PR.
-- Preservar a identidade Git configurada pelo utilizador.
-- Antes de finalizar um commit, rever a mensagem completa.
+- Do not create commits or Pull Requests without an explicit request.
+- Do not add `Co-authored-by` trailers or credits to AI tools in commits, PR titles or PR descriptions.
+- Preserve the Git identity configured by the user.
+- Before finishing a commit, review the whole message.

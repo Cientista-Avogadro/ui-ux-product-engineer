@@ -1,40 +1,41 @@
-# UI/UX Audit — [Nome do produto]
+# UI/UX Audit: [Product name]
 
-- Data:
-- Branch/commit:
+- Date:
+- Branch and commit:
 - Stack:
-- Âmbito:
-- Páginas/fluxos analisados:
+- Scope:
+- Pages and flows analysed:
 
-## Resumo executivo
-[Principais conclusões]
+## Executive summary
+[Main conclusions]
 
-## Findings priorizados
+## Prioritised findings
 
-### [ID] [Título]
-- Severidade: Crítica / Alta / Média / Baixa
-- Confiança: Alta / Média / Baixa
-- Evidência:
-- Impacto:
-- Recomendação:
-- Risco/dependências:
-- Validação necessária:
+### [ID] [Title]
+- Severity: Critical / High / Medium / Low
+- Confidence: High / Medium / Low
+- Verified by: Browser / Code / To be confirmed
+- Evidence:
+- Impact:
+- Recommendation:
+- Risk and dependencies:
+- Validation needed:
 
-## Fundamentos e design system
-[Tokens, componentes, padrões]
+## Foundations and design system
+[Tokens, components, patterns]
 
-## UX e microcopy
-[Fluxos, formulários, estados]
+## UX and microcopy
+[Flows, forms, states]
 
-## Acessibilidade e responsividade
-[Observações e limitações]
+## Accessibility and responsiveness
+[Observations and limitations]
 
-## Plano faseado
-1. Fundações:
+## Phased plan
+1. Foundations:
 2. Layout shell:
-3. Fluxos prioritários:
+3. Priority flows:
 4. QA:
 
-## Aprovação
-- Âmbito aprovado:
-- Decisões pendentes:
+## Approval
+- Approved scope:
+- Pending decisions:

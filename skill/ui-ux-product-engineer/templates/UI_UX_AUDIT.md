@@ -1,27 +1,27 @@
-# UI/UX Product Quality — Registo de execução
+# UI/UX Product Quality: execution record
 
-## Estado
-- Fase atual: Diagnóstico / A aguardar aprovação / Implementação / QA / Concluído
-- Âmbito aprovado:
-- Data:
+## Status
+- Current phase: Diagnosis / Awaiting approval / Implementation / QA / Done
+- Approved scope:
+- Date:
 
 ## Baseline
 - Stack:
-- Comandos existentes:
-- Testes/build antes das alterações:
+- Existing commands:
+- Tests and build before changes:
 
 ## Findings
-| ID | Prioridade | Problema | Evidência | Estado |
-|---|---|---|---|---|
+| ID | Priority | Problem | Evidence | Verified by | Status |
+|---|---|---|---|---|---|
 
-## Decisões de design
+## Design decisions
 
-## Alterações realizadas
-| Ficheiro | Alteração | Motivo |
+## Changes made
+| File | Change | Reason |
 |---|---|---|
 
-## Verificação
-| Verificação | Resultado | Observações |
+## Verification
+| Check | Result | Notes |
 |---|---|---|
 
-## Pendências e riscos
+## Pending items and risks

@@ -1,21 +1,21 @@
-# Padrões de componentes e shadcn/ui
+# Component and shadcn/ui patterns
 
-## Antes de usar
-1. Inspecionar `components/ui`, aliases, configuração do CLI e dependências instaladas.
-2. Confirmar API e versão do componente no próprio código do projeto.
-3. Reutilizar componentes existentes e variantes suportadas.
-4. Se faltar um componente, propor o comando `npx shadcn@latest add <component>` e aguardar aprovação antes de instalar.
+## Before using
+1. Inspect `components/ui`, aliases, CLI configuration and installed dependencies.
+2. Confirm the component API and version in the project's own code.
+3. Reuse existing components and supported variants.
+4. If a component is missing, propose `npx shadcn@latest add <component>` and wait for approval before installing.
 
-## Princípios
-- shadcn/ui é uma base de componentes copiáveis e customizáveis, não uma garantia automática de bom design.
-- Usar `variant` e `size` existentes antes de adicionar classes específicas.
-- Classes `className` são apropriadas para composição/layout e ajustes pontuais; evitar sobrescrever sistematicamente a API do componente.
-- Não substituir elementos semânticos estruturais (`main`, `nav`, `section`, `form`, `label`) por componentes de UI.
-- Preferir Button, Input, Textarea, Select, Checkbox, RadioGroup, Switch, Dialog, AlertDialog, Sheet, DropdownMenu, Popover, Tooltip, Badge, Table, Tabs, Skeleton, Alert e Separator quando disponíveis e adequados.
-- Verificar foco, teclado, nomes acessíveis, estados disabled e mensagens de validação.
-- Não misturar bibliotecas de ícones sem razão; respeitar a biblioteca já adotada.
+## Principles
+- shadcn/ui is a base of copyable, customisable components, not an automatic guarantee of good design.
+- Use existing `variant` and `size` before adding specific classes.
+- `className` is fine for composition, layout and small adjustments; avoid systematically overriding the component API.
+- Do not replace structural semantic elements (`main`, `nav`, `section`, `form`, `label`) with UI components.
+- Prefer Button, Input, Textarea, Select, Checkbox, RadioGroup, Switch, Dialog, AlertDialog, Sheet, DropdownMenu, Popover, Tooltip, Badge, Table, Tabs, Skeleton, Alert and Separator when available and suitable.
+- Check focus, keyboard, accessible names, disabled states and validation messages.
+- Do not mix icon libraries without reason; respect the one already adopted.
 
-## Cuidado
-- A API pode variar entre versões e configurações. Nunca inventar imports, props ou nomes de componentes.
-- Não executar instalação de pacotes ou CLI sem autorização.
-- Não converter todas as tags HTML em componentes shadcn: HTML semântico continua correto para estrutura e conteúdo.
+## Care
+- The API may differ between versions and configurations. Never invent imports, props or component names.
+- Do not install packages or run a CLI without authorisation.
+- Do not convert every HTML tag into a shadcn component: semantic HTML remains right for structure and content.

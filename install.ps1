@@ -11,7 +11,7 @@ $SkillTarget = Join-Path $ClaudeHome "skills\ui-ux-product-engineer"
 $AgentTarget = Join-Path $ClaudeHome "agents"
 
 if (-not (Test-Path (Join-Path $SkillSource "SKILL.md"))) {
-    throw "Não foi encontrado skill\ui-ux-product-engineer\SKILL.md. Extrai o ZIP completo antes de executar."
+    throw "skill\ui-ux-product-engineer\SKILL.md was not found. Extract the whole ZIP before running."
 }
 
 $AgentFiles = Get-ChildItem -Path $AgentsSource -Filter "*.md" -File
@@ -19,7 +19,7 @@ $Targets = @($SkillTarget) + @($AgentFiles | ForEach-Object { Join-Path $AgentTa
 $Conflicts = @($Targets | Where-Object { Test-Path $_ })
 
 if ($Conflicts.Count -gt 0 -and -not $Force) {
-    throw "Nada foi instalado porque estes destinos já existem:`n$($Conflicts -join "`n")`nFaz backup ou executa novamente com -Force para substituir."
+    throw "Nothing was installed because these targets already exist:`n$($Conflicts -join "`n")`nBack them up, or run again with -Force to replace them."
 }
 
 New-Item -ItemType Directory -Force -Path (Split-Path -Parent $SkillTarget) | Out-Null
@@ -36,8 +36,8 @@ foreach ($Agent in $AgentFiles) {
 }
 
 Write-Host ""
-Write-Host "Instalação concluída." -ForegroundColor Green
+Write-Host "Installation complete." -ForegroundColor Green
 Write-Host "Skill: $SkillTarget"
-Write-Host "Agentes: $AgentTarget"
+Write-Host "Agents: $AgentTarget"
 Write-Host ""
-Write-Host "Reinicia o Claude Code e executa: /ui-ux-product-engineer"
+Write-Host "Restart Claude Code and run: /ui-ux-product-engineer"
