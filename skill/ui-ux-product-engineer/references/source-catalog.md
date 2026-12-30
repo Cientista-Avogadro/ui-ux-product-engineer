@@ -1,27 +1,27 @@
-# Biblioteca de referências oficiais — UI/UX Product Engineer
+# Official reference library: UI/UX Product Engineer
 
-Esta biblioteca orienta a pesquisa dos agentes. Os links são pontos de partida, não uma lista fechada. Consultar a documentação da tecnologia realmente usada no projeto e confirmar se a página continua atualizada antes de aplicar uma recomendação.
+This library guides the agents' research. The links are starting points, not a closed list. Consult the documentation of the technology actually used in the project and confirm the page is current before applying a recommendation.
 
-## Princípios transversais e acessibilidade
+## Cross-cutting principles and accessibility
 
 - WCAG 2.2 (W3C): https://www.w3.org/TR/WCAG22/
-- WAI — recursos e padrões de acessibilidade: https://www.w3.org/WAI/
+- WAI accessibility resources and standards: https://www.w3.org/WAI/
 - WAI-ARIA Authoring Practices: https://www.w3.org/WAI/ARIA/apg/
 - MDN Web Docs: https://developer.mozilla.org/
 - web.dev — Learn Accessibility: https://web.dev/learn/accessibility/
 - Inclusive Components: https://inclusive-components.design/
 - The A11Y Project: https://www.a11yproject.com/
 
-## UX, pesquisa e conteúdo
+## UX, research and content
 
-- Nielsen Norman Group — artigos e métodos UX: https://www.nngroup.com/articles/
-- GOV.UK Service Manual — user research e design: https://www.gov.uk/service-manual
+- Nielsen Norman Group — UX articles and methods: https://www.nngroup.com/articles/
+- GOV.UK Service Manual — user research and design: https://www.gov.uk/service-manual
 - GOV.UK Design System: https://design-system.service.gov.uk/
 - 18F Methods: https://methods.18f.gov/
-- Material Design — fundamentos e usabilidade: https://m3.material.io/
+- Material Design — foundations and usability: https://m3.material.io/
 - Microsoft Fluent 2: https://fluent2.microsoft.design/
 
-## Web — padrões, frameworks e componentes
+## Web: standards, frameworks and components
 
 - Vercel Web Interface Guidelines: https://vercel.com/design/guidelines
 - MDN HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
@@ -42,7 +42,7 @@ Esta biblioteca orienta a pesquisa dos agentes. Os links são pontos de partida,
 - Bootstrap: https://getbootstrap.com/docs/
 - US Web Design System: https://designsystem.digital.gov/
 
-## Mobile — iOS, Android e multiplataforma
+## Mobile: iOS, Android and cross-platform
 
 - Apple Human Interface Guidelines: https://developer.apple.com/design/human-interface-guidelines/
 - Apple Design Resources: https://developer.apple.com/design/resources/
@@ -66,7 +66,7 @@ Esta biblioteca orienta a pesquisa dos agentes. Os links são pontos de partida,
 - Tauri: https://tauri.app/start/
 - Qt Design Studio / Qt docs: https://doc.qt.io/
 
-## Design systems, visual language e prototipagem
+## Design systems, visual language and prototyping
 
 - Material Design 3: https://m3.material.io/
 - Apple HIG: https://developer.apple.com/design/human-interface-guidelines/
@@ -80,7 +80,7 @@ Esta biblioteca orienta a pesquisa dos agentes. Os links são pontos de partida,
 - Mantine: https://mantine.dev/
 - Figma Help Center: https://help.figma.com/
 
-## Motion, gráficos e dados
+## Motion, charts and data
 
 - Material motion: https://m3.material.io/styles/motion/overview
 - Apple motion HIG: https://developer.apple.com/design/human-interface-guidelines/motion
@@ -90,7 +90,7 @@ Esta biblioteca orienta a pesquisa dos agentes. Os links são pontos de partida,
 - Apache ECharts: https://echarts.apache.org/en/index.html
 - Recharts: https://recharts.org/en-US/
 
-## Qualidade, testes e desempenho
+## Quality, testing and performance
 
 - Playwright: https://playwright.dev/docs/intro
 - Cypress: https://docs.cypress.io/
@@ -102,13 +102,13 @@ Esta biblioteca orienta a pesquisa dos agentes. Os links são pontos de partida,
 - Android UI testing: https://developer.android.com/training/testing
 - Xcode UI testing: https://developer.apple.com/documentation/xctest/user_interface_tests
 
-## Regras de utilização
+## Usage rules
 
-1. Priorizar documentação oficial da plataforma, framework ou biblioteca instalada no repositório.
-2. Para requisitos de acessibilidade, usar WCAG/WAI como referência normativa; não tratar artigos ou opiniões como norma.
-3. Confirmar a versão usada no `package.json`, lockfile, `Podfile`, `pubspec.yaml`, Gradle ou ficheiros equivalentes. Não aplicar APIs de versões diferentes sem verificar.
-4. Não copiar interfaces de concorrentes. Usar referências para compreender padrões, comportamento, acessibilidade e convenções.
-5. Não assumir que um padrão iOS se aplica a Android, nem que um padrão Web se aplica a Mobile/Desktop.
-6. Se fontes discordarem, explicar o conflito e dar prioridade à documentação oficial e à plataforma-alvo.
-7. Registar no relatório as fontes consultadas, o que foi aproveitado e a data da consulta.
-8. Nunca inventar uma referência, API, componente, guideline ou resultado de teste.
+1. Prioritise official documentation of the platform, framework or library installed in the repository.
+2. For accessibility requirements, use WCAG and WAI as the normative reference; do not treat articles or opinions as a standard.
+3. Confirm the version in `package.json`, lockfile, `Podfile`, `pubspec.yaml`, Gradle or equivalent. Do not apply APIs from other versions without checking.
+4. Do not copy competitor interfaces. Use references to understand patterns, behaviour, accessibility and conventions.
+5. Do not assume an iOS pattern applies to Android, or a Web pattern to Mobile or Desktop.
+6. If sources disagree, explain the conflict and give priority to official documentation and the target platform.
+7. Record in the report the sources consulted, what was used and the date.
+8. Never invent a reference, API, component, guideline or test result.

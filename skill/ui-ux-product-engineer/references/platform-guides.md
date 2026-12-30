@@ -1,69 +1,69 @@
-# Guia de seleção por plataforma
+# Platform selection guide
 
-## Web responsiva e PWA
-Verificar:
-- semântica HTML antes de ARIA;
-- navegação por teclado, foco visível e gestão de foco;
-- layouts fluidos, zoom, reflow e breakpoints;
-- formulários, validação e autocomplete;
-- estados loading, empty, error, success e offline;
-- performance, Core Web Vitals e acessibilidade;
-- comportamento em browsers e dispositivos suportados.
+## Responsive web and PWA
+Check:
+- HTML semantics before ARIA;
+- keyboard navigation, visible focus and focus management;
+- fluid layouts, zoom, reflow and breakpoints;
+- forms, validation and autocomplete;
+- loading, empty, error, success and offline states;
+- performance, Core Web Vitals and accessibility;
+- behaviour in supported browsers and devices.
 
-Fontes principais: MDN, W3C/WAI, web.dev, Vercel Web Interface Guidelines e documentação do framework/biblioteca instalada.
+Main sources: MDN, W3C/WAI, web.dev, Vercel Web Interface Guidelines and the documentation of the installed framework or library.
 
 ## iOS
-Verificar:
-- Human Interface Guidelines e convenções iOS;
-- safe areas, Dynamic Type e VoiceOver;
-- gestos e alternativas acessíveis;
-- navegação, sheets, dialogs e permissões;
-- estados de rede, notificações e feedback háptico quando aplicável;
-- consistência com componentes nativos e expectativas do utilizador.
+Check:
+- Human Interface Guidelines and iOS conventions;
+- safe areas, Dynamic Type and VoiceOver;
+- gestures and accessible alternatives;
+- navigation, sheets, dialogs and permissions;
+- network states, notifications and haptic feedback when applicable;
+- consistency with native components and user expectations.
 
-Fontes principais: Apple HIG, Apple Developer Documentation e documentação da framework instalada.
+Main sources: Apple HIG, Apple Developer Documentation and the installed framework documentation.
 
 ## Android
-Verificar:
-- Android Design e Material 3 quando apropriado;
-- tamanhos de toque, TalkBack e escala de fonte;
-- edge-to-edge, insets e barras do sistema;
-- navegação de sistema, back behavior e permissões;
-- teclado, estados offline e diferentes densidades/ecrãs;
-- adaptação a versões Android suportadas.
+Check:
+- Android Design and Material 3 when appropriate;
+- touch sizes, TalkBack and font scale;
+- edge to edge, insets and system bars;
+- system navigation, back behaviour and permissions;
+- keyboard, offline states and different densities and screens;
+- adaptation to supported Android versions.
 
-Fontes principais: Android Developers, Material 3 e documentação da framework instalada.
+Main sources: Android Developers, Material 3 and the installed framework documentation.
 
-## React Native / Expo / Flutter / Ionic
-Não assumir que uma app multiplataforma deve imitar exatamente a Web.
-Verificar:
-- componentes e APIs realmente usados;
-- diferenças de plataforma;
-- navegação, teclado, safe areas e gestos;
-- desempenho em dispositivos reais;
-- acessibilidade nativa e comportamento offline;
-- bibliotecas instaladas e respetivas versões.
+## React Native, Expo, Flutter, Ionic
+Do not assume a cross-platform app must imitate the Web.
+Check:
+- components and APIs actually used;
+- platform differences;
+- navigation, keyboard, safe areas and gestures;
+- performance on real devices;
+- native accessibility and offline behaviour;
+- installed libraries and their versions.
 
-Fontes principais: documentação oficial da tecnologia e guidelines Apple/Android.
+Main sources: official documentation of the technology and Apple and Android guidelines.
 
 ## Desktop
-Verificar:
-- convenções de Windows, macOS ou Linux;
-- redimensionamento, janelas, densidade e layouts adaptáveis;
-- menus, atalhos, foco e navegação por teclado;
-- áreas de arrastar, barras de título e comportamento de janelas;
-- acessibilidade, escalas de ecrã e múltiplos monitores;
-- integração com o sistema operativo sem sacrificar consistência.
+Check:
+- Windows, macOS or Linux conventions;
+- resizing, windows, density and adaptive layouts;
+- menus, shortcuts, focus and keyboard navigation;
+- drag areas, title bars and window behaviour;
+- accessibility, display scaling and multiple monitors;
+- operating system integration without losing consistency.
 
-Fontes principais: Microsoft Windows App Design, Apple HIG, Electron/Tauri/Qt conforme a stack.
+Main sources: Microsoft Windows App Design, Apple HIG, and Electron, Tauri or Qt depending on the stack.
 
-## TV, wearable, kiosk e outros
-Não reutilizar automaticamente padrões mobile ou web.
-Identificar distância de visualização, método de input, contexto físico, acessibilidade, restrições de hardware e guidelines oficiais específicas. Se não houver fonte adequada, declarar a incerteza e pedir validação humana.
+## TV, wearable, kiosk and others
+Do not automatically reuse mobile or web patterns.
+Identify viewing distance, input method, physical context, accessibility, hardware constraints and specific official guidelines. If there is no adequate source, state the uncertainty and ask for human validation.
 
-## Projetos multi-plataforma
-Manter uma base de identidade visual partilhada quando fizer sentido, mas permitir padrões de interação nativos. Separar:
-- tokens e marca partilhados;
-- componentes realmente partilháveis;
-- adaptações específicas por plataforma;
-- critérios de QA por plataforma.
+## Multi-platform projects
+Keep a shared visual identity where it makes sense, but allow native interaction patterns. Separate:
+- shared tokens and brand;
+- truly shareable components;
+- platform-specific adaptations;
+- QA criteria per platform.

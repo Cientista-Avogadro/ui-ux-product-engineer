@@ -1,33 +1,33 @@
-# Checklist de acessibilidade e responsividade
+# Accessibility and responsiveness checklist
 
-## Semântica e nomes
-- Elementos nativos corretos para estrutura e ações.
-- Labels associados aos campos.
-- Botões com nome acessível e finalidade clara.
-- Imagens informativas com texto alternativo adequado; decorativas ignoradas por tecnologias assistivas.
-- ARIA apenas quando semântica HTML não for suficiente.
+## Semantics and names
+- Correct native elements for structure and actions.
+- Labels associated with fields.
+- Buttons with an accessible name and clear purpose.
+- Informative images with suitable alternative text; decorative ones ignored by assistive technology.
+- ARIA only when HTML semantics are not enough.
 
-## Teclado e foco
-- Todas as ações operáveis por teclado.
-- Ordem de foco lógica.
-- Indicador de foco visível.
-- Dialogs com gestão de foco e fecho apropriado.
-- Não depender apenas de hover, cor ou movimento.
+## Keyboard and focus
+- All actions operable by keyboard.
+- Logical focus order.
+- Visible focus indicator.
+- Dialogs with focus management and a proper way to close.
+- Do not depend only on hover, colour or motion.
 
 ## Visual
-- Contraste suficiente para texto e controlos.
-- Estados não comunicados apenas por cor.
-- Zoom e redimensionamento sem perda de conteúdo.
-- Alvos de interação confortáveis para o dispositivo.
+- Sufficient contrast for text and controls.
+- States not communicated by colour alone.
+- Zoom and resizing without loss of content.
+- Interaction targets comfortable for the device.
 
-## Responsividade
-Validar, quando possível, larguras desktop, tablet e mobile:
-- Navegação e sidebar.
-- Tabelas e conteúdo de alta densidade.
-- Formulários e botões.
-- Dialogs, sheets e menus.
-- Overflow horizontal e truncagem.
-- Ordem e prioridade do conteúdo.
+## Responsiveness
+Validate, when possible, desktop, tablet and mobile widths:
+- Navigation and sidebar.
+- Tables and high-density content.
+- Forms and buttons.
+- Dialogs, sheets and menus.
+- Horizontal overflow and truncation.
+- Content order and priority.
 
-## Limite de validação
-Uma revisão estática do código não substitui testes com teclado, leitor de ecrã ou browser. Declarar claramente o que foi efetivamente verificado.
+## Limit of validation
+A static code review does not replace keyboard, screen reader or browser testing. State clearly what was actually checked.

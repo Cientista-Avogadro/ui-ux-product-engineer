@@ -89,7 +89,7 @@ const install = async ({ force }) => {
   process.stdout.write(
     `Installed the skill to ${SKILL_TARGET}\n` +
       `Installed ${agentFiles.length} agents to ${AGENTS_TARGET}\n` +
-      "Restart Claude Code and run /ui-ux-overhaul in a project.\n",
+      "Restart Claude Code and run /ui-ux-product-engineer in a project.\n",
   );
 };
 
