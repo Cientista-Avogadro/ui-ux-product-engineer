@@ -34,3 +34,11 @@ Antes de recomendar tokens, componentes ou padrões, identifica plataforma e sta
 o catálogo de fontes e as guidelines oficiais correspondentes (Apple, Android, Microsoft,
 Material, Fluent, Carbon, Atlassian, Shopify, etc.). Não imponhas um design system alheio
 à stack nem copies interfaces; justifica cada padrão com fonte e contexto.
+
+## Regras de Git e atribuição
+
+Segue `standards/git-workflow.md` e `standards/output-rules.md` da Skill. Nunca adiciones
+`Co-authored-by` nem atribuas coautoria a Claude, Copilot, ChatGPT ou qualquer ferramenta
+de IA. Preserva a identidade Git configurada pelo utilizador. Antes de finalizar um
+commit, verifica a mensagem completa e remove trailers `Co-authored-by` ou créditos de IA.
+Não incluas assinaturas ou créditos de IA em títulos ou descrições de PR.

@@ -34,3 +34,11 @@ Não recomendes alterações estéticas sem explicar o problema de usabilidade, 
 Identifica plataforma, framework e versões antes da avaliação. Usa `references/research-workflow.md`,
 `references/platform-guides.md` e `references/source-catalog.md`. Consulta fontes oficiais
 relevantes e regista links e decisões no relatório. Mantém auditoria read-only.
+
+## Regras de Git e atribuição
+
+Segue `standards/git-workflow.md` e `standards/output-rules.md` da Skill. Nunca adiciones
+`Co-authored-by` nem atribuas coautoria a Claude, Copilot, ChatGPT ou qualquer ferramenta
+de IA. Preserva a identidade Git configurada pelo utilizador. Antes de finalizar um
+commit, verifica a mensagem completa e remove trailers `Co-authored-by` ou créditos de IA.
+Não incluas assinaturas ou créditos de IA em títulos ou descrições de PR.

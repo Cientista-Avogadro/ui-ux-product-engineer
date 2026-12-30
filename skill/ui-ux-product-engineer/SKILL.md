@@ -122,3 +122,12 @@ Web/shadcn/ui se aplicam a Mobile ou Desktop. Adapta os critérios à plataforma
 Na auditoria, inclui no relatório as referências efetivamente consultadas, a decisão
 que cada uma apoiou e eventuais limitações de pesquisa. Pesquisa não autoriza
 alterações: mantém o modo read-only até aprovação explícita do utilizador.
+
+## Git, commits e Pull Requests
+
+Aplica sempre `standards/git-workflow.md` e `standards/output-rules.md`, incluindo
+quando delegares trabalho a qualquer agente. Nunca adiciones `Co-authored-by` nem
+atribuas coautoria a Claude, Copilot, ChatGPT ou ferramentas de IA. Preserva a
+identidade Git já configurada pelo utilizador. Antes de finalizar um commit, inspeciona
+a mensagem completa e remove qualquer trailer `Co-authored-by` ou crédito de IA.
+Não incluas assinaturas ou créditos de IA em títulos ou descrições de PR.
