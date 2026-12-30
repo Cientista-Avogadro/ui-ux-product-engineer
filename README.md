@@ -7,7 +7,7 @@ de auditoria e instruções de instalação para Windows, macOS e Linux.
 
 ## O que inclui
 
-- Skill `/ui-ux-overhaul`, com diagnóstico somente leitura e implementação após aprovação.
+- Skill `/ui-ux-product-engineer`, com diagnóstico somente leitura e implementação após aprovação.
 - Agentes para auditoria visual, sistemas de design, revisão frontend, UX e QA visual.
 - Referências para acessibilidade, princípios de design, plataformas, pesquisa,
   shadcn/ui e microcopy.
@@ -93,7 +93,7 @@ Depois de instalar, reinicia o Claude Code ou abre uma nova sessão, entra na pa
 projeto que queres auditar e executa:
 
 ```text
-/ui-ux-overhaul
+/ui-ux-product-engineer
 ```
 
 A skill começa por analisar e propor um plano. Não altera ficheiros até aprovares
@@ -103,10 +103,13 @@ explicitamente a implementação.
 
 - `skill/ui-ux-product-engineer/`: skill, referências, padrões e templates instalados.
 - `agents/`: agentes especializados.
-- `references/`: cópias de referência para consulta no repositório.
-- `templates/`: templates de auditoria.
+- `evals/`: página com defeitos conhecidos para medir a Skill.
 - `install.ps1`: instalador para Windows.
 - `bin/cli.js`: instalador multiplataforma para npx.
+
+## Atualizar desde a versão 1.x
+
+Na versão 2.0 os agentes passaram a ter o prefixo `uxpe-`. O instalador não apaga os antigos. Se só os usavas por causa desta Skill, remove de `~/.claude/agents` os ficheiros `design-system-specialist.md`, `frontend-refactor.md`, `ui-auditor.md`, `ux-reviewer.md` e `visual-qa.md`. As regras de Git deixaram de ser aplicadas e estão em `skill/ui-ux-product-engineer/optional/`.
 
 ## Limites
 

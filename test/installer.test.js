@@ -48,11 +48,11 @@ test("installs the skill and all agent files under the isolated user home", asyn
 
   const agentFiles = await fs.readdir(agentsDirectory);
   assert.deepEqual(agentFiles.sort(), [
-    "design-system-specialist.md",
-    "frontend-refactor.md",
-    "ui-auditor.md",
-    "ux-reviewer.md",
-    "visual-qa.md",
+    "uxpe-design-system-specialist.md",
+    "uxpe-frontend-refactor.md",
+    "uxpe-ui-auditor.md",
+    "uxpe-ux-reviewer.md",
+    "uxpe-visual-qa.md",
   ]);
   assert.match(result.stdout, /Installed 5 agents/);
 });
@@ -67,7 +67,7 @@ test("refuses existing targets without force and leaves them unchanged", async (
   );
   const existingSkillFile = path.join(skillDirectory, "SKILL.md");
   const agentsDirectory = path.join(claudeHome, "agents");
-  const existingAgentFile = path.join(agentsDirectory, "ui-auditor.md");
+  const existingAgentFile = path.join(agentsDirectory, "uxpe-ui-auditor.md");
 
   await fs.mkdir(skillDirectory, { recursive: true });
   await fs.mkdir(agentsDirectory, { recursive: true });
@@ -80,7 +80,7 @@ test("refuses existing targets without force and leaves them unchanged", async (
   assert.match(result.stderr, /Installation stopped/);
   assert.equal(await fs.readFile(existingSkillFile, "utf8"), "local skill");
   assert.equal(await fs.readFile(existingAgentFile, "utf8"), "local agent");
-  assert.deepEqual(await fs.readdir(agentsDirectory), ["ui-auditor.md"]);
+  assert.deepEqual(await fs.readdir(agentsDirectory), ["uxpe-ui-auditor.md"]);
 });
 
 test("force overwrites matching files while preserving unrelated agents", async () => {
@@ -96,7 +96,7 @@ test("force overwrites matching files while preserving unrelated agents", async 
   await fs.mkdir(skillDirectory, { recursive: true });
   await fs.mkdir(agentsDirectory, { recursive: true });
   await fs.writeFile(path.join(skillDirectory, "obsolete.md"), "old file");
-  await fs.writeFile(path.join(agentsDirectory, "ui-auditor.md"), "old agent");
+  await fs.writeFile(path.join(agentsDirectory, "uxpe-ui-auditor.md"), "old agent");
   await fs.writeFile(path.join(agentsDirectory, "custom-agent.md"), "keep me");
 
   const result = runInstaller(home, "--force");
@@ -107,9 +107,23 @@ test("force overwrites matching files while preserving unrelated agents", async 
     "keep me",
   );
   assert.notEqual(
-    await fs.readFile(path.join(agentsDirectory, "ui-auditor.md"), "utf8"),
+    await fs.readFile(path.join(agentsDirectory, "uxpe-ui-auditor.md"), "utf8"),
     "old agent",
   );
   await assert.rejects(fs.access(path.join(skillDirectory, "obsolete.md")));
   await fs.access(path.join(skillDirectory, "SKILL.md"));
+});
+
+test("skill and agent names match their files", async () => {
+  const skillRoot = path.join(PROJECT_ROOT, "skill", "ui-ux-product-engineer");
+  const skill = await fs.readFile(path.join(skillRoot, "SKILL.md"), "utf8");
+  assert.match(skill, /^name: ui-ux-product-engineer\r?$/m);
+
+  for (const file of await fs.readdir(path.join(PROJECT_ROOT, "agents"))) {
+    const agent = await fs.readFile(path.join(PROJECT_ROOT, "agents", file), "utf8");
+    const name = path.basename(file, ".md");
+    assert.ok(name.startsWith("uxpe-"), file);
+    assert.match(agent, new RegExp(`^name: ${name}\\r?$`, "m"));
+    assert.ok(skill.includes(`\`${name}\``), `${name} is not listed in SKILL.md`);
+  }
 });

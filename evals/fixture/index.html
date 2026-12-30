@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acme Studio</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: auto; padding: 24px; }
+  .muted { color: #b8b8b8; }
+  #dialog { position: fixed; inset: 20% 10%; background: #fff; border: 1px solid #333; padding: 24px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<h1>01 01 - About us</h1>
+<h2 data-highlight="scale with you">We build tools that</h2>
+<p class="muted">Trusted by teams since 2019.</p>
+<p>We have shipped 12 projects.</p>
+<p>Our 9 projects are listed below.</p>
+<img src="team.jpg" alt="Our team" width="320" height="120">
+
+<h2>Courses</h2>
+<button data-filter="design">Design</button>
+<ul id="courses"></ul>
+
+<button id="open">Book a call</button>
+<div id="dialog" role="dialog" aria-modal="true" aria-label="Book a call" hidden>
+  <p>Pick a time.</p>
+  <button id="close">Close</button>
+</div>
+
+<h2>Contact</h2>
+<form id="contact">
+  <input type="email" placeholder="Email" required>
+  <button type="submit">Send</button>
+</form>
+
+<script>
+  const courses = [
+    ["HTML", "code"], ["CSS", "code"], ["JavaScript", "code"],
+    ["Figma", "design"], ["Typography", "design"],
+  ]
+  const render = (filter) => {
+    const visible = courses.slice(0, 3).filter(([, kind]) => !filter || kind === filter)
+    document.querySelector("#courses").innerHTML =
+      visible.map(([name]) => `<li>${name}</li>`).join("") || "<li>No courses found.</li>"
+  }
+  render()
+  document.querySelector("[data-filter]").onclick = () => render("design")
+
+  const dialog = document.querySelector("#dialog")
+  document.querySelector("#open").onclick = () => { dialog.hidden = false }
+  document.querySelector("#close").onclick = () => { dialog.hidden = true }
+
+  document.querySelector("#contact").onsubmit = async (event) => {
+    event.preventDefault()
+    try {
+      const response = await fetch("/api/contact", { method: "POST" })
+      if (response.ok) event.target.reset()
+    } catch (error) {
+      console.error(error)
+    }
+  }
+</script>
+</body>
+</html>

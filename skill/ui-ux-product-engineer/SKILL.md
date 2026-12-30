@@ -1,5 +1,5 @@
 ---
-name: ui-ux-overhaul
+name: ui-ux-product-engineer
 description: Audita e melhora a qualidade visual, UX, acessibilidade e implementação frontend de aplicações existentes. Usa quando o utilizador pedir auditoria UI/UX, remoção de AI slop, refatoração visual, padronização shadcn/ui, melhoria de microcopy, responsividade ou revisão de interfaces.
 disable-model-invocation: true
 ---
@@ -50,6 +50,30 @@ Não interpretes silêncio, pedidos vagos ou o simples envio do relatório como 
 
 Termina pedindo aprovação explícita para implementar. Não alteres ficheiros nesta fase.
 
+## Inspeção no browser (obrigatória quando a aplicação corre)
+
+Usa a ferramenta de browser que já estiver disponível, por esta ordem:
+
+1. Ferramenta integrada no ambiente (por exemplo Claude in Chrome ou um browser pane).
+2. Playwright, por MCP ou já instalado no projeto ou na máquina.
+3. Se não houver nenhuma, propõe instalar o Playwright e aguarda aprovação.
+
+Antes do relatório:
+
+1. Captura as páginas principais em desktop e mobile, claro e escuro, em cada idioma que o produto suporte.
+2. Abre as capturas e procura texto cortado, imagens em falta, numeração ou conteúdo duplicado.
+3. Testa o caminho de erro dos formulários com a resposta simulada, sem enviar dados reais.
+4. Testa filtros, menus e diálogos, incluindo teclado e Escape.
+5. Em páginas com mais de 16000 px, captura por fatias: o browser pode repetir o topo.
+
+Guarda as capturas fora do repositório, identificadas como "antes", e repete as mesmas depois de implementar.
+Se a aplicação não correr ou não houver browser, escreve no relatório: "Validação visual não feita".
+
+## Nível de verificação
+
+Cada finding indica como foi verificado: `Browser`, `Código` ou `Por confirmar`.
+Um finding de severidade Crítica ou Alta não pode ficar `Por confirmar`: verifica-o ou baixa a severidade e explica porquê.
+
 ## Fase 2 — Fundações (após aprovação)
 
 - Confirma o âmbito aprovado e verifica o estado atual do repositório/diff.
@@ -82,11 +106,11 @@ Executa os scripts existentes para typecheck, lint, testes e build. Não invente
 
 Quando útil, delega tarefas delimitadas aos agentes instalados:
 
-- `ui-auditor`: diagnóstico visual e estrutural, sem escrita.
-- `design-system-specialist`: auditoria de tokens e componentes, sem escrita.
-- `ux-reviewer`: fluxos, microcopy e estados, sem escrita.
-- `frontend-refactor`: implementação apenas no âmbito aprovado.
-- `visual-qa`: revisão e testes, sem escrita.
+- `uxpe-ui-auditor`: diagnóstico visual e estrutural, sem escrita.
+- `uxpe-design-system-specialist`: auditoria de tokens e componentes, sem escrita.
+- `uxpe-ux-reviewer`: fluxos, microcopy e estados, sem escrita.
+- `uxpe-frontend-refactor`: implementação apenas no âmbito aprovado.
+- `uxpe-visual-qa`: revisão e testes, sem escrita.
 
 Os agentes reportam evidências e recomendações. Tu integras resultados, resolves conflitos e manténs a responsabilidade pela coerência global. Não delegues decisões de negócio.
 
@@ -98,7 +122,7 @@ O registo deve conter: âmbito, baseline, problemas, decisões, ficheiros altera
 
 ## Formato da resposta inicial
 
-Ao invocar `/ui-ux-overhaul`, começa por confirmar que vais fazer apenas diagnóstico. Depois explora o projeto e entrega:
+Ao invocar `/ui-ux-product-engineer`, começa por confirmar que vais fazer apenas diagnóstico. Depois explora o projeto e entrega:
 
 1. Resumo executivo.
 2. Stack e arquitetura observadas.
@@ -125,9 +149,4 @@ alterações: mantém o modo read-only até aprovação explícita do utilizador
 
 ## Git, commits e Pull Requests
 
-Aplica sempre `standards/git-workflow.md` e `standards/output-rules.md`, incluindo
-quando delegares trabalho a qualquer agente. Nunca adiciones `Co-authored-by` nem
-atribuas coautoria a Claude, Copilot, ChatGPT ou ferramentas de IA. Preserva a
-identidade Git já configurada pelo utilizador. Antes de finalizar um commit, inspeciona
-a mensagem completa e remove qualquer trailer `Co-authored-by` ou crédito de IA.
-Não incluas assinaturas ou créditos de IA em títulos ou descrições de PR.
+Segue as convenções do repositório e do utilizador. Não cries commits nem PRs sem pedido explícito.
